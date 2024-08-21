@@ -1,6 +1,21 @@
 Welcome to the githru-vscode-ext iseo's wiki!
 
-<h1>Test Code</h1>
+<h1>기여 활동 내역</h1>
+    <ul>
+        <li>
+          <a href="https://github.com/githru/githru-vscode-ext/pull/544">
+             🎖️ githru 열리기 전까지 progress 표시
+          </a> 
+        </li>
+        <li>
+          <a href="https://github.com/githru/githru-vscode-ext/issues/547">
+            🎖️ 리드미 contributors 인원 일치하지 않는 문제 
+          </a> 
+        </li>
+    </ul>
+
+<h1>Note</h1>
+<h2>Test Code</h2>
     <ul>
         <li>
           <a href="https://github.com/yuiseo/githru-vscode-ext/wiki/test(vscode):-Vscode%E2%80%90extension-test-%EC%8B%A4%ED%96%89">
@@ -13,4 +28,7 @@ Welcome to the githru-vscode-ext iseo's wiki!
           </a> 
         </li>
     </ul>
+<br/>
+
+<h1>이슈 생성 내역</h1>
 
