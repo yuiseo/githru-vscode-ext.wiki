@@ -1,6 +1,6 @@
 Welcome to the githru-vscode-ext iseo's wiki!
 
-<h1>활동 내역</h1>
+<h1>🏃🏻‍♀️ 활동 내역</h1>
 <h2>🎖️ 기여</h2>
     <ul>
         <li>
