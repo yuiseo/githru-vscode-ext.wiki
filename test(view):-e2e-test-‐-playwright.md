@@ -56,15 +56,17 @@ test.describe("home", () => {
   });
 });
 ```
-> 기존 테스트 코드 실행시 기존 test코드 중 하나인 `has title` 만 정상 작동하였다.
+<br/>
+기존 테스트 코드 실행시 기존 test코드 중 하나인 `has title` 만 정상 작동하였다.<br/>
 살펴보니 두번째 테스트 케이스의 selector를 찾는 부분에서 data-testid 값을 찾는 부분에서 문제가 발생하고 있었다.
-![image](https://github.com/user-attachments/assets/0e36fa55-b46b-4f9a-b984-4f94b4d58b1b)
+> ![image](https://github.com/user-attachments/assets/0e36fa55-b46b-4f9a-b984-4f94b4d58b1b)
 view 화면을 띄어 디버깅 해보니 해당 요소가 정의되어 있지 않았다.
 
-그래서 기존 코드의 selector를 class로 찾아 container들을 찾도록 수정 하였다.
-그런데 해당 테스트 코드 시나리오는 첫번째 인덱스 cluster를 클릭 후, 
-그 다음 인덱스의 cluster를 찾아 transform 속성을 찾는거로 파악 되는데 어떤 시나리오를 생각하고 작성한지 명확하지 않았다.
-따라서, cluster 클릭시 나올 수 있는 다른 테스트를 하나 작성해 보았다.
+그래서 기존 코드의 selector를 class로 찾아 container들을 찾도록 수정 하였다.<br/>
+그런데 해당 테스트 코드 시나리오는 첫번째 인덱스 cluster를 클릭 후, <br/>
+그 다음 인덱스의 cluster를 찾아 transform 속성을 찾는거로 파악 되는데 어떤 시나리오를 생각하고 작성한지 명확하지 않았다.<br/>
+따라서, cluster 클릭시 나올 수 있는 다른 테스트를 하나 작성해 보았다.<br/>
+
 ```typescript
   test("opens detail container on cluster click", async ({ page }) => {
     await page.waitForSelector(".cluster-graph__container", { state: "attached" });
