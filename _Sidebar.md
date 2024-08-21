@@ -1,3 +1,9 @@
+<h1>
+  <a href="https://github.com/yuiseo/githru-vscode-ext/wiki">
+    Home
+  </a>
+</h1>
+<br/>
 <h1>🏃🏻‍♀️ 활동 내역</h1>
 <h2>👀 보고서</h2>
     <ul>
@@ -33,7 +39,7 @@
           </a> 
         </li>
     </ul>
-
+<br/>
 <h1>📝 노트</h1>
 <h2>🧪 Test Code</h2>
     <ul>
