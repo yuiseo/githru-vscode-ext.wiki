@@ -15,6 +15,18 @@ Welcome to the githru-vscode-ext iseo's wiki!
         </li>
     </ul>
 <h2>이슈 생성</h2>
+    <ul>
+        <li>
+          <a href="https://github.com/githru/githru-vscode-ext/issues/591">
+            💬 사용성 증대를 위한toast 메세지를 통해 오류 메시지를 보여주기 제안
+          </a> 
+        </li>
+        <li>
+          <a href="https://github.com/githru/githru-vscode-ext/issues/547">
+             💬 리드미 contributors 인원 일치하지 않는 문제
+          </a> 
+        </li>
+    </ul>
 
 <h1>Note</h1>
 <h2>Test Code</h2>
