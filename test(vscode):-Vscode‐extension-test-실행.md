@@ -106,3 +106,5 @@ suite("Extension Test Suite", () => {
   });
 });
 ```
+## 실행 결과
+![image](https://github.com/user-attachments/assets/8a45d415-fd80-413c-a129-27fe027de730)
