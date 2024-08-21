@@ -1,29 +1,29 @@
 Welcome to the githru-vscode-ext iseo's wiki!
 
 <h1>활동 내역</h1>
-<h2>기여</h2>
+<h2>🎖️ 기여</h2>
     <ul>
         <li>
           <a href="https://github.com/githru/githru-vscode-ext/pull/544">
-             🎖️ githru 열리기 전까지 progress 표시
+             githru 열리기 전까지 progress 표시
           </a> 
         </li>
         <li>
           <a href="https://github.com/githru/githru-vscode-ext/issues/547">
-            🎖️ 리드미 contributors 인원 일치하지 않는 문제 
+            리드미 contributors 인원 일치하지 않는 문제 
           </a> 
         </li>
     </ul>
-<h2>이슈 생성</h2>
+<h2>💬 이슈 생성</h2>
     <ul>
         <li>
           <a href="https://github.com/githru/githru-vscode-ext/issues/591">
-            💬 사용성 증대를 위한toast 메세지를 통해 오류 메시지를 보여주기 제안
+             사용성 증대를 위한toast 메세지를 통해 오류 메시지를 보여주기 제안
           </a> 
         </li>
         <li>
           <a href="https://github.com/githru/githru-vscode-ext/issues/547">
-             💬 리드미 contributors 인원 일치하지 않는 문제
+             리드미 contributors 인원 일치하지 않는 문제
           </a> 
         </li>
     </ul>
