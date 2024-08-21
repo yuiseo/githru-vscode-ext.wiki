@@ -1,12 +1,12 @@
 # vscode 테스트 실행 방법
 관련 설정 및 테스트 코드를 작성후 다음 명령어를 입력.
-```
+```bash
 npm test
 ```
 
 ## 관련 설정
 ### package.json
-```
+```json
   "scripts": {
     "test": "node ./out/test/runTest.js"
   },
@@ -15,7 +15,7 @@ test 실행을 node로 실행하기 때문에 commonJS 문법을 사용하여 �
 > 왜인지는 모르겠으나 package.json에서 "type":"module"을 입력해도 import를 사용할 수 없었음.
 
 ### src/test/runTest.ts - test진입점
-```
+```typescript
 /* eslint-disable @typescript-eslint/no-var-requires */
 const { runTests } = require('@vscode/test-electron');
 const path = require('path');
@@ -40,7 +40,7 @@ main();
 ```
 
 ### srt/test/suite/index.ts
-```
+```typescript
 /* eslint-disable @typescript-eslint/no-var-requires */
 const glob = require("glob");
 const MochaLib = require("mocha");
@@ -87,7 +87,7 @@ module.exports = { run };
 예를 들면 extension.ts의 경우 extension.test.ts
 
 ### 테스트 코드 예시
-```
+```typescript
 // src/test/suite/extension.test.ts
 
 /* eslint-disable @typescript-eslint/no-var-requires */
