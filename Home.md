@@ -1,6 +1,14 @@
-Welcome to the githru-vscode-ext iseo's wiki!
+2024 오픈소스 컨트리뷰션 아카데미(OSSCA) githru-vscode-ext 프로젝트를 참여하며 작성하는 위키입니다!
 
 <h1>🏃🏻‍♀️ 활동 내역</h1>
+<h2>👀 보고서</h2>
+    <ul>
+        <li>
+          <a href="https://oesiu24.notion.site/Challenges-_-e96fc105b44b4f2ba566db34fad84998?pvs=4">
+             중간 보고서
+          </a> 
+        </li>
+    </ul>
 <h2>🎖️ 기여</h2>
     <ul>
         <li>
