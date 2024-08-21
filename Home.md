@@ -1,6 +1,7 @@
 Welcome to the githru-vscode-ext iseo's wiki!
 
-<h1>기여 활동 내역</h1>
+<h1>활동 내역</h1>
+<h2>기여</h2>
     <ul>
         <li>
           <a href="https://github.com/githru/githru-vscode-ext/pull/544">
@@ -13,6 +14,7 @@ Welcome to the githru-vscode-ext iseo's wiki!
           </a> 
         </li>
     </ul>
+<h2>이슈 생성</h2>
 
 <h1>Note</h1>
 <h2>Test Code</h2>
@@ -30,5 +32,5 @@ Welcome to the githru-vscode-ext iseo's wiki!
     </ul>
 <br/>
 
-<h1>이슈 생성 내역</h1>
+
 
