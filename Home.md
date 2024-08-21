@@ -28,17 +28,17 @@ Welcome to the githru-vscode-ext iseo's wiki!
         </li>
     </ul>
 
-<h1>Note</h1>
-<h2>Test Code</h2>
+<h1>📝 노트</h1>
+<h2>🧪 Test Code</h2>
     <ul>
         <li>
           <a href="https://github.com/yuiseo/githru-vscode-ext/wiki/test(vscode):-Vscode%E2%80%90extension-test-%EC%8B%A4%ED%96%89">
-            ✔️ vscode-extension 테스트 환경 실행
+            vscode-extension 테스트 환경 실행
           </a> 
         </li>
         <li>
           <a href="https://github.com/yuiseo/githru-vscode-ext/wiki/test(view):-e2e-test-%E2%80%90-playwright">
-            ✔️ playwright 테스트 환경 실행 및 코드 작성
+            playwright 테스트 환경 실행 및 코드 작성
           </a> 
         </li>
     </ul>
