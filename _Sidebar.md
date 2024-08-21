@@ -1,4 +1,4 @@
-<h1> 🦷 Test1 </h1>
+<h1>Vscode 모듈</h1>
     <ul>
         <li><a href=https://github.com/yuiseo/githru-vscode-ext/wiki/test"> 🦗 테스트1</a> </li>
         <li><a href="https://github.com/yuiseo/githru-vscode-ext/wiki/test"> 🍺 테스트2</a> </li>
@@ -8,7 +8,7 @@
         <li><a href="https://github.com/yuiseo/githru-vscode-ext/wiki/test"> 🌊 테스트6</a> </li>
     </ul>
 
-<h1> 🤡 Test2 </h1>
+<h1>View 모듈</h1>
     <details>
         <summary>
             🤖 토글~
