@@ -21,6 +21,11 @@
             리드미 contributors 인원 일치하지 않는 문제 
           </a> 
         </li>
+        <li>
+          <a href="https://github.com/githru/githru-vscode-ext/pull/679">
+            git 연동이 안된 프로젝트에서 무한로딩 증상 개선
+          </a> 
+        </li>
     </ul>
 
 <h2>💬 이슈 생성</h2>
