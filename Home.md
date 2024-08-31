@@ -17,7 +17,7 @@
           </a> 
         </li>
         <li>
-          <a href="https://github.com/githru/githru-vscode-ext/issues/547">
+          <a href="https://github.com/githru/githru-vscode-ext/pull/565">
             리드미 contributors 인원 일치하지 않는 문제 
           </a> 
         </li>
