@@ -1,9 +1,3 @@
-<h1>
-  <a href="https://github.com/yuiseo/githru-vscode-ext/wiki">
-    Home
-  </a>
-</h1>
-
 <h1>🏃🏻‍♀️ 활동 내역</h1>
 <h2>👀 보고서</h2>
     <ul>
@@ -21,13 +15,29 @@
           </a> 
         </li>
         <li>
-          <a href="https://github.com/githru/githru-vscode-ext/issues/547">
+          <a href="https://github.com/githru/githru-vscode-ext/pull/565">
             리드미 contributors 인원 일치하지 않는 문제 
           </a> 
         </li>
+        <li>
+          <a href="https://github.com/githru/githru-vscode-ext/pull/679">
+            git 연동이 안된 프로젝트에서 무한로딩 증상 개선
+          </a> 
+        </li>
+        <li>
+          <a href="https://github.com/githru/githru-vscode-ext/pull/670">
+           E2E test: 클러스터 클릭 관련 TC 테스트 코드 수정
+          </a> 
+        </li>
     </ul>
+
 <h2>💬 이슈 생성</h2>
     <ul>
+        <li>
+          <a href="https://github.com/githru/githru-vscode-ext/issues/669">
+             e2e 테스트 - when click cluster 케이스 실패 관련
+          </a> 
+        </li>
         <li>
           <a href="https://github.com/githru/githru-vscode-ext/issues/591">
              사용성 증대를 위한toast 메세지를 통해 오류 메시지를 보여주기 제안
